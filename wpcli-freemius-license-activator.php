@@ -1,14 +1,4 @@
 <?php
-/**
- * Plugin Name: Freemius License CLI
- * Description: Adds a WP-CLI command to auto-activate Freemius licenses.
- * Version: 1.0.0
- */
-
-if ( ! defined( 'ABSPATH' ) ) {
-	exit;
-}
-
 if ( defined( 'WP_CLI' ) && WP_CLI ) {
 
 	class Freemius_License_CLI_Command {
